@@ -1,7 +1,7 @@
 window.DIVIS_AI_DATA = {
-  "updatedAt": "2026-11-26",
-  "lastCheckedAt": "2026-11-30 09:19",
-  "latestReceivedNavDate": "2026-11-26",
+  "updatedAt": "2026-11-27",
+  "lastCheckedAt": "2026-11-30 11:19",
+  "latestReceivedNavDate": "2026-11-27",
   "fundBaseNav": 1.0009620009620008,
   "priceBase": 5120.71,
   "points": [
@@ -971,6 +971,16 @@ window.DIVIS_AI_DATA = {
       "cumulativeNav": 1.0512,
       "returnNav": 1.04815179,
       "priceIndex": 5480.15,
+      "distributionPerUnit": null,
+      "distributionMethod": null
+    },
+    {
+      "date": "11-27",
+      "axisLabel": "11-27",
+      "nav": 1.0136,
+      "cumulativeNav": 1.0636,
+      "returnNav": 1.0611333,
+      "priceIndex": 5483.72,
       "distributionPerUnit": null,
       "distributionMethod": null
     }
