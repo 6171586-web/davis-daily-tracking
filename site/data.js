@@ -1,6 +1,6 @@
 window.DIVIS_AI_DATA = {
   "updatedAt": "2026-12-08",
-  "lastCheckedAt": "2026-12-09 09:19",
+  "lastCheckedAt": "2026-12-10 09:19",
   "latestReceivedNavDate": "2026-12-08",
   "fundBaseNav": 1.0009620009620008,
   "priceBase": 5120.71,
