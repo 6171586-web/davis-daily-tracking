@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-22",
-  "lastCheckedAt": "2026-12-23 10:20",
-  "latestReceivedNavDate": "2026-12-22",
+  "updatedAt": "2026-12-23",
+  "lastCheckedAt": "2026-12-24 09:20",
+  "latestReceivedNavDate": "2026-12-23",
   "fundBaseNav": 1.0009620009620008,
   "priceBase": 5120.71,
   "points": [
@@ -1151,6 +1151,16 @@
       "cumulativeNav": 1.0722,
       "returnNav": 1.0701366,
       "priceIndex": 5564.41,
+      "distributionPerUnit": null,
+      "distributionMethod": null
+    },
+    {
+      "date": "12-23",
+      "axisLabel": "12-23",
+      "nav": 1.024,
+      "cumulativeNav": 1.074,
+      "returnNav": 1.07202101,
+      "priceIndex": 5593.15,
       "distributionPerUnit": null,
       "distributionMethod": null
     }
